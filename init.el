@@ -47,8 +47,8 @@
 			  magit-topgit magit-vcsh marginalia markdown-mode
 			  markdown-preview-eww markdown-preview-mode mew migemo
 			  nyan-mode orderless ox-mediawiki php-mode pos-tip
-			  rainbow-delimiters rinari typescript-mode vertico viewer
-			  w3m yaml yaml-imenu yaml-mode yasnippet)))
+			  powershell rainbow-delimiters rinari typescript-mode
+			  vertico viewer w3m yaml yaml-imenu yaml-mode yasnippet)))
 
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
