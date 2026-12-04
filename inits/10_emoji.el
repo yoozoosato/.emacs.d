@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-*
+
 (when (display-graphic-p)
   (let ((emoji-font (cond
                      ((eq system-type 'windows-nt) "Segoe UI Emoji")
