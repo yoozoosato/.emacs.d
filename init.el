@@ -1,3 +1,11 @@
+;;; -*- lexical-binding: t; -*-*
+
+;; MacOS エラー対策
+(when (eq system-type 'darwin)
+  (setenv "MACOSX_DEPLOYMENT_TARGET"
+          (or (getenv "MACOSX_DEPLOYMENT_TARGET")
+              (string-trim (shell-command-to-string "sw_vers -productVersion")))))
+
 ;; add load-path
 (let ((dir (expand-file-name "~/.emacs.d/lisp")))
   (if (member dir load-path) nil

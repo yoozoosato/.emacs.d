@@ -46,3 +46,6 @@ org-persist/
 
 # project
 bookmarks.eld
+
+# cache
+eln-cache
