@@ -40,8 +40,9 @@
  '(package-selected-packages
    '(ac-cider ac-emmet ac-emoji ac-etags ac-html ac-html-bootstrap
 			  auto-async-byte-compile clojure-mode consult corfu
-			  csharp-mode dash deferred e2wm e2wm-R e2wm-bookmark
-			  e2wm-direx e2wm-pkgex4pl e2wm-sww e2wm-term
+			  corfu-candidate-overlay corfu-prescient csharp-mode dash
+			  deferred e2wm e2wm-R e2wm-bookmark e2wm-direx
+			  e2wm-pkgex4pl e2wm-svg-clock e2wm-sww e2wm-term
 			  exec-path-from-shell helm howm init-loader js2-mode
 			  json-mode key-chord magit magit-annex
 			  magit-browse-commit magit-commit-mark magit-delta

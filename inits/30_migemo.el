@@ -8,7 +8,7 @@
  ;; for Mac
  ((string-match "apple-darwin" system-configuration)
   (setq migemo-command "cmigemo")
-  (setq migemo-dictionary "/usr/local/share/migemo/utf-8/migemo-dict")
+  (setq migemo-dictionary "/usr/local/share/cmigemo/utf-8/migemo-dict")
   )
  ;; for Ubuntu Linux
  ;; migemo was installed with command 'sudo apt-get install migemo'
