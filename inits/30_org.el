@@ -64,3 +64,9 @@
 (with-eval-after-load 'org
   ;; 見出しやリストに応じた自動インデントを行わない
   (setq org-adapt-indentation nil))
+
+;; Mac で One Drive に保存していると毎回警告が出るのでその対応
+;; 外部でファイルが変更された場合に自動でバッファを読み直す
+(global-auto-revert-mode 1)
+;; 未変更のファイルについて、再読み込みの確認メッセージを出さない
+(setq auto-revert-check-vc-info t)
